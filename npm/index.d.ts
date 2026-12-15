@@ -30,6 +30,7 @@ declare module '@apiverve/countrylanguages' {
       officialName:          null | string;
       officialLanguages:     (null | string)[];
       officialLanguageCount: number | null;
+      officialLanguageCodes: (null | string)[];
   }
 
   export default class countrylanguagesWrapper {
