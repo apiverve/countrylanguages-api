@@ -46,6 +46,9 @@ namespace APIVerve.API.CountryLanguages
 
         [JsonProperty("officialLanguageCount")]
         public long? OfficialLanguageCount { get; set; }
+
+        [JsonProperty("officialLanguageCodes")]
+        public string[] OfficialLanguageCodes { get; set; }
     }
 
     public partial class Premium

@@ -11,7 +11,7 @@ namespace APIVerve.API.CountryLanguages
     public class CountryLanguagesQueryOptions
     {
         /// <summary>
-        /// The Country 2 letter ISO code for which you want to get languages for data (e.g., ZW)
+        /// The country: a 2-letter ISO code (e.g., ZW), a 3-letter code, UK, or an English name (Zimbabwe)
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
