@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-countrylanguages"
-version = "1.2.7"
+version = "1.2.8"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Country Languages lists official and commonly spoken languages for any country using its two-letter ISO code. It returns the common country name, formal official name, an array of recognized languages, and the total language count."
+description = "Country Languages lists the official languages of any country by its ISO code or English name. It returns the common country name, formal official name, an array of official languages with their ISO 639-3 codes, and the total language count."
 keywords = ["country languages api", "country language lookup", "languages spoken by country", "official languages by country", "list country languages"]
 readme = "README.md"
 requires-python = ">=3.9"

@@ -1,7 +1,7 @@
 Country Languages API
 ============
 
-Country Languages lists official and commonly spoken languages for any country using its two-letter ISO code. It returns the common country name, formal official name, an array of recognized languages, and the total language count.
+Country Languages lists the official languages of any country by its ISO code or English name. It returns the common country name, formal official name, an array of official languages with their ISO 639-3 codes, and the total language count.
 
 
 [![PyPI version](https://img.shields.io/pypi/v/apiverve-countrylanguages.svg)](https://pypi.org/project/apiverve-countrylanguages/)
@@ -121,7 +121,24 @@ print(result)
       "Xhosa",
       "Zimbabwean Sign Language"
     ],
-    "officialLanguageCount": 15
+    "officialLanguageCount": 15,
+    "officialLanguageCodes": [
+      "bwg",
+      "eng",
+      "kck",
+      "khi",
+      "ndc",
+      "nde",
+      "nya",
+      "sna",
+      "sot",
+      "toi",
+      "tsn",
+      "tso",
+      "ven",
+      "xho",
+      "zib"
+    ]
   }
 }
 ```
