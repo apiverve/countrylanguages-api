@@ -61,6 +61,7 @@ class CountrylanguagesData {
   String? officialName;
   List<String>? officialLanguages;
   num? officialLanguageCount;
+  List<String>? officialLanguageCodes;
 
   CountrylanguagesData({
     this.country,
@@ -68,6 +69,7 @@ class CountrylanguagesData {
     this.officialName,
     this.officialLanguages,
     this.officialLanguageCount,
+    this.officialLanguageCodes,
   });
 
   factory CountrylanguagesData.fromJson(Map<String, dynamic> json) => CountrylanguagesData(
@@ -76,6 +78,7 @@ class CountrylanguagesData {
       officialName: json['officialName'],
       officialLanguages: (json['officialLanguages'] as List?)?.cast<String>(),
       officialLanguageCount: json['officialLanguageCount'],
+      officialLanguageCodes: (json['officialLanguageCodes'] as List?)?.cast<String>(),
     );
 }
 

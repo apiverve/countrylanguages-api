@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/countrylanguages?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] (required) - The Country 2 letter ISO code for which you want to get languages for data (e.g., ZW)
+/// * [country] (required) - The country: a 2-letter ISO code (e.g., ZW), a 3-letter code, UK, or an English name (Zimbabwe)
 class CountrylanguagesClient {
   final String apiKey;
   final String baseUrl;
