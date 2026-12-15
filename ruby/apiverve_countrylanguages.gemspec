@@ -2,12 +2,12 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "apiverve_countrylanguages"
-  spec.version       = "1.2.7"
+  spec.version       = "1.2.8"
   spec.authors       = ["APIVerve"]
   spec.email         = ["hello@apiverve.com"]
 
   spec.summary       = "Country Languages API - Ruby Client"
-  spec.description   = "Country Languages lists official and commonly spoken languages for any country using its two-letter ISO code. It returns the common country name, formal official name, an array of recognized languages, and the total language count."
+  spec.description   = "Country Languages lists the official languages of any country by its ISO code or English name. It returns the common country name, formal official name, an array of official languages with their ISO 639-3 codes, and the total language count."
   spec.homepage      = "https://apiverve.com/marketplace/countrylanguages?utm_source=ruby&utm_medium=referral&utm_content=homepage"
   spec.license       = "MIT"
   spec.required_ruby_version = ">= 2.7.0"
